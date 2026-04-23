@@ -102,11 +102,16 @@ box-shadow:0 10px 30px rgba(0,0,0,0.5);
 function sendToWhatsApp(e){
 e.preventDefault();
 
-let text=`New Client:
-Name: ${name.value}
-Business: ${business.value}
-Contact: ${contact.value}
-Needs: ${message.value}`;
+let name = document.getElementById("name").value;
+let business = document.getElementById("business").value;
+let contact = document.getElementById("contact").value;
+let message = document.getElementById("message").value;
+
+let text = `New Client:
+Name: ${name}
+Business: ${business}
+Contact: ${contact}
+Needs: ${message}`;
 
 window.open("https://wa.me/639206516469?text="+encodeURIComponent(text));
 }
@@ -130,7 +135,6 @@ setInterval(()=>{
 i = (i + 1) % reviews.length;
 document.getElementById("review-box").innerHTML = reviews[i];
 }, 5000);
-
 </script>
 
 </body>
